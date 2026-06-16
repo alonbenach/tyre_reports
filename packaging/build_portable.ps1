@@ -48,7 +48,7 @@ Place the approved reference workbooks for the current motorcycle campaign in th
 
 - canonical fitment mapping.xlsx
 - price list Pirelli and competitors.xlsx
-- campaign 2026.xlsx
+- campaign.xlsx
 
 Future versions of the app may manage these files through admin workflows, but for now they are maintained manually.
 "@

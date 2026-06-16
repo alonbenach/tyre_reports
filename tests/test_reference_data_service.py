@@ -43,7 +43,7 @@ class ReferenceDataRefreshTests(unittest.TestCase):
         for name in [
             "canonical fitment mapping.xlsx",
             "price list Pirelli and competitors.xlsx",
-            "campaign 2026.xlsx",
+            "campaign.xlsx",
         ]:
             (source_dir / name).write_bytes(b"placeholder")
 

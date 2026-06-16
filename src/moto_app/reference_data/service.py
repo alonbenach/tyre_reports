@@ -355,7 +355,7 @@ def get_core_reference_status(db_path: Path) -> CoreReferenceStatus:
 def refresh_reference_data(db_path: Path, source_dir: Path) -> ReferenceRefreshResult:
     mapping_file = source_dir / "canonical fitment mapping.xlsx"
     price_list_file = source_dir / "price list Pirelli and competitors.xlsx"
-    campaign_file = source_dir / "campaign 2026.xlsx"
+    campaign_file = source_dir / "campaign.xlsx"
     expected_files = [mapping_file, price_list_file, campaign_file]
     missing_files = [str(path) for path in expected_files if not path.exists()]
     if missing_files:

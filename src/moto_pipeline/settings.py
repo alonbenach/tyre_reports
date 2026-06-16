@@ -12,7 +12,7 @@ REPORT_DIR = ROOT / "reports"
 ASSETS_DIR = ROOT / "assets"
 LOGOS_DIR = ASSETS_DIR / "logos"
 CAMPAIGN_DIR = DATA_DIR / "campaign rules"
-CAMPAIGN_FILE = CAMPAIGN_DIR / "campaign 2026.xlsx"
+CAMPAIGN_FILE = CAMPAIGN_DIR / "campaign.xlsx"
 MAPPING_FILE = CAMPAIGN_DIR / "canonical fitment mapping.xlsx"
 PRICE_LIST_FILE = CAMPAIGN_DIR / "price list Pirelli and competitors.xlsx"
 
