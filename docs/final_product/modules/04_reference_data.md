@@ -65,7 +65,7 @@ This module is part of the backend/application layer.
 - Reference refresh should be an explicit backend or admin action, not an automatic step in every weekly run.
 - Weekly pipeline runs are manually triggered in phase 1.
 - The initial reference source files are:
-  - `data/campaign rules/campaign 2026.xlsx`
+  - `data/campaign rules/campaign.xlsx`
   - `data/campaign rules/canonical fitment mapping.xlsx`
   - `data/campaign rules/price list Pirelli and competitors.xlsx`
 - Each reference refresh must record source file path, checksum, refresh timestamp, and outcome status.
